@@ -1,0 +1,37 @@
+{
+  "MTL": {
+    "class": "models.MTLModel",
+    "trainer_strategy": "trainers.MTLTrainer",
+    "tester_strategy": "testers.MTLTester",
+    "backbone": "POMO-MTL Transformer",
+    "lat_method": "Zero-initialized encoder side branches"
+  },
+  "MOE": {
+    "class": "models.MOEModel",
+    "trainer_strategy": "trainers.MOETrainer",
+    "tester_strategy": "testers.MOETester",
+    "backbone": "MVMoE",
+    "lat_method": "Zero-initialized encoder side branches"
+  },
+  "MOE_LIGHT": {
+    "class": "models.MOEModel_Light",
+    "trainer_strategy": "trainers.MOELightTrainer",
+    "tester_strategy": "testers.MOELightTester",
+    "backbone": "MVMoE-L",
+    "lat_method": "Zero-initialized encoder side branches"
+  },
+  "CADA": {
+    "class": "models.CADAModel",
+    "trainer_strategy": "trainers.CADATrainer",
+    "tester_strategy": "testers.CADATester",
+    "backbone": "CaDA dual-stream encoder",
+    "lat_method": "Zero-initialized encoder side branches"
+  },
+  "RELD": {
+    "class": "models.ReLDModel",
+    "trainer_strategy": "trainers.ReLDTrainer",
+    "tester_strategy": "testers.ReLDTester",
+    "backbone": "ReLD",
+    "lat_method": "Zero-initialized encoder side branches"
+  }
+}
